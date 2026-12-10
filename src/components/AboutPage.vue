@@ -11,7 +11,7 @@ const creator = {
 };
 
 const filled = (v: string) => !!v && !v.startsWith('[') && !v.includes('YOUR-USERNAME');
-const byline = [creator.name, creator.role, creator.location].filter(filled).join(', ');
+const byline = [creator.name, creator.role].filter(filled).join(', ');
 const details = [
   { label: 'My hands mostly', value: creator.whatMyHandsDoMost },
   { label: 'Favorite reset', value: creator.favoriteResetHabit },
