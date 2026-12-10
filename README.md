@@ -2,6 +2,7 @@
   <img src="docs/logo.png" alt="Healthy Hands logo" width="96" />
   <h1>Healthy Hands</h1>
   <p>Private hand and wrist self-checks: webcam range of motion, motor tests, symptom surveys, a one-page summary for your clinician, and a breathing studio. Runs entirely in the browser.</p>
+  <p><a href="https://june-s13.github.io/healthy-hands/"><strong>Open the app →</strong></a></p>
 </div>
 
 > **Not a medical diagnosis.** Healthy Hands helps you notice patterns and bring clear notes to a healthcare professional.
@@ -46,7 +47,7 @@ src/
   style.css               colour tokens (dark and light) and the few shared classes
   components/
     TestsView.vue         test tabs and settings
-    BaselineRunner.vue    five-run sets, saving, pain stop
+    BaselineRunner.vue    three-run sets, saving, pain stop
     tests/                FittsTest, TapTest, HoldTest, MirrorGame
     CheckinView.vue       symptoms + brief survey, one page
     ReportView.vue        report with section chooser
