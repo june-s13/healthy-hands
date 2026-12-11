@@ -1,6 +1,14 @@
 <div align="center">
   <img src="docs/logo.png" alt="Healthy Hands logo" width="96" />
   <h1>Healthy Hands</h1>
+  <p>
+    <a href="https://github.com/june-s13/healthy-hands/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/june-s13/healthy-hands/deploy.yml?branch=main&label=ci&logo=github" alt="CI status" /></a>
+    <img src="https://img.shields.io/badge/vue-3.5-4FC08D?logo=vuedotjs&logoColor=white" alt="Vue 3.5" />
+    <img src="https://img.shields.io/badge/typescript-5.9-3178C6?logo=typescript&logoColor=white" alt="TypeScript 5.9" />
+    <img src="https://img.shields.io/badge/node-20.19%2B-5FA04E?logo=nodedotjs&logoColor=white" alt="Node 20.19+" />
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/june-s13/healthy-hands" alt="License" /></a>
+    <a href="https://june-s13.github.io/healthy-hands/"><img src="https://img.shields.io/badge/demo-live-2f6f5f" alt="Live demo" /></a>
+  </p>
   <p>Private hand and wrist self-checks: webcam range of motion, motor tests, symptom surveys, a one-page summary for your clinician, and a breathing studio. Runs entirely in the browser.</p>
   <p><a href="https://june-s13.github.io/healthy-hands/"><strong>Open the app →</strong></a></p>
 </div>
